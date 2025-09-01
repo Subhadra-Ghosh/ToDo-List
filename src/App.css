@@ -1,0 +1,50 @@
+
+.input{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+   
+}
+
+form{
+    display: flex;
+    width: 1000px;
+    
+    margin: auto;
+    gap: 10px;
+    height: 30px;
+}
+form input{
+    flex-basis: 80%;
+}
+form button{
+    flex-basis: 20%;
+}
+.deco {
+   text-decoration: line-through;
+}
+ .outerdiv{
+    width: 1000px;
+    margin: auto;
+ }
+
+.outerdiv ul{
+   margin: 0px;
+   padding: 0px;
+}
+.outerdiv ul li{
+    margin: 10px;
+    list-style: none;
+    background-color: black;
+    color: white;
+    height: 30px;
+    padding: 10px;
+    font-size: 25px;
+    position: relative;
+} 
+
+.outerdiv ul li span{
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+}
